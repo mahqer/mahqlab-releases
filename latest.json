@@ -1,31 +1,30 @@
 {
   "manifest": {
     "app": "MahqLAB",
-    "version": "2.1.6",
+    "version": "2.1.7",
     "notes": [
-      "Fixed: Startup audit closed with an error when you pressed Enter, Space or T on a system-wide app. It now opens Task Manager's Startup tab like it should",
-      "Session recorder: a session cut off by a PC crash or power loss now opens, with everything it recorded up to that moment",
-      "Buttons that open a Windows page or a link (Windows Security, Windows Update, Discord, the store and more) show a message instead of an error screen on PCs where Windows can't open them",
-      "OLED guard: keeps protecting through screen changes, still finds your screen if you move it to another port, and no longer goes black during fullscreen video in Store apps like Netflix",
-      "Game profiles: Valorant's stretched res now says what it does. It gives a bigger HUD at a lower resolution; true stretch was patched by Riot, so players stay normal width"
+      "OLED guard: now protects your screen even when a game is left open in the background or sitting on its menu. Before, an open game with a profile switched it off",
+      "OLED guard: controllers count as input, so your screen will not go black while you play with one",
+      "Screen Director: your monitors now show in one clean row with their switches and brightness sliders lined up, and the sliders no longer run into each other",
+      "Screen Director: a screen you turn back on gets its own spot again, even if you turn several back on in a different order"
     ],
     "editions": {
       "lite": {
-        "file": "releases/MahqLAB-2.1.6-lite.lock",
-        "sha256": "fae4e4f35dfa09653a572484062cfeca0250d5498e7bb05b421aba031d959b84",
-        "size": 224916
+        "file": "releases/MahqLAB-2.1.7-lite.lock",
+        "sha256": "97c1a0d887fd09a422719ccaa812822582f0dd6a5017e018f142f3d844a1d70a",
+        "size": 225993
       },
       "full": {
-        "file": "releases/MahqLAB-2.1.6-full.lock",
-        "sha256": "261198594bd66f2deffcd22d05511f1ccfe3c16078567effff91b133b20099fd",
-        "size": 769058
+        "file": "releases/MahqLAB-2.1.7-full.lock",
+        "sha256": "749e494f91ed1339ba4eff8f8b6ce35c0f39899d11a0ebd8fff079912a8bb229",
+        "size": 772737
       }
     },
     "revoked": [],
-    "released": "2026-11-13 22:46 UTC"
+    "released": "2026-12-19 17:56 UTC"
   },
-  "sig": "1420947f89bc99dc482bcc59e11cbf4c5ceb5cd3b865a5934fe49e45ff487af9d2c6a31d60185567b513cdd4605fe8ed49a1b72c2b5bb57173c2ecd62ed69307",
+  "sig": "bda02277289dac32572516ceaeba27199434c51f221c5a6bea7c9ac020e65b13483f594a87b66e81b2cefab46ecc9e2a7bcfdb5c635804c6c94dc32d53898e0d",
   "sigs": [
-    "99d1ae645b355ea127ed6432b86d6588fb80295524057a287ed4a1f9c5ef7ae0e7a6159b713d6df64aca768c70569e37fc1ef15b0e78414206693b064b917602"
+    "2872637d96d331e507498b4d8195a8d7cf9b2b504f28e5c1673a0a1b981069667c0cef3538f9ba0731cc6bd2ac6ea01a48d241f2e8ed7cdc0c51372c845bde07"
   ]
 }
